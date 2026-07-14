@@ -1,0 +1,1 @@
+- [Workflow port detection workaround](workflow-port-detection.md) — waitForPort omitted from workflow; Replit's platform health check fails for this app even though port 5000 opens correctly.

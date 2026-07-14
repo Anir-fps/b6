@@ -1,0 +1,22 @@
+Act as an expert full-stack developer and UI/UX designer. I need to build a secure admin dashboard that displays confidential data (accessible via an Admin Email and Password login). The landing/login experience needs a dynamic visual element: an animation driven by a random photo prompt.
+
+Please rewrite the feature requirements using the following specific constraints and layout rules:
+
+### 1. Vocabulary & Terminology Replacements
+*   Completely remove and replace the terms "Architecture" and "Photorealistic".
+*   In their place, use the term "the creator user" to represent the source, authorship, or style-driver of the visual asset.
+
+### 2. Photo Grid / Card Layout & Hover Interactivity
+Every photo card or visual block must implement the following precise UI behaviors:
+*   **Top-Left Hover Overlay:** When a user hovers over a photo, a subtle, semi-transparent overlay must appear in the top-left corner. This overlay must display the metrics: "Click View Counter" (e.g., "👁️ 1,240 views").
+*   **Space-Optimized "Save to Collection" Button:** The "Save to Collection" button currently takes up too much layout space. Redesign it to be highly compact. Use a clean, space-saving icon (like a minimalist bookmark, plus icon, or compact folder icon) that expands slightly or reveals a sleek tooltip only on hover, preserving maximum screen real estate.
+
+### 3. Core System Requirements
+*   **Authentication & Security:** Secure login screen (Admin Email/Password) with hashed credentials (bcrypt), protected routing via JWT/sessions, and automatic redirect for unauthenticated sessions.
+*   **Animation by Random Photo Prompt:** On the login/landing screen, implement smooth CSS or Framer Motion animations triggered when a random photo loads, driven dynamically by a randomized keyword prompt representing "the creator user".
+*   **Admin Dashboard:** Clean layout with a sidebar, a header showing the active admin's email, a clean data table/metrics area for secret data, and a "Sign Out" action.
+
+### 4. Tech Stack Preference
+[Insert your preferred tech stack here, e.g., Next.js + Tailwind CSS + Framer Motion + Lucide Icons]
+
+Please provide the step-by-step implementation guide, focusing heavily on the updated Tailwind/CSS layout for the compact button and the top-left hover state.

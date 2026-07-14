@@ -1,0 +1,22 @@
+Act as an expert full-stack developer and creative UI designer. I need to build a secure admin dashboard that displays confidential/secret data, accessible only via an Admin Email and Password login. Additionally, I want a dynamic, visually engaging landing/login page that features fluid animations driven by a random photo prompt.
+
+Please provide the architecture, database schema, and complete code implementation based on the following requirements:
+
+### 1. Authentication & Route Security
+*   **Sign-In System:** Create a secure login page requesting an Admin Email and Password.
+*   **Security Best Practices:** Hash passwords securely (e.g., bcrypt) and use JWT or sessions for state management. Protect the dashboard route so unauthenticated users are redirected to login.
+
+### 2. Animated UI & "Random Photo Prompt" Feature
+*   **Dynamic Visuals:** On the login screen, integrate a dynamic animation or background visual. 
+*   **Random Prompt Integration:** Fetch a random image or generative art asset using an external API (like Unsplash API, Picsum, or a generative AI image API) based on a collection of randomized creative prompts (e.g., "cyberpunk data stream", "abstract geometric motion", "minimalist network node").
+*   **Smooth Animations:** Use CSS animations, Framer Motion, or WebGL/Three.js to create a smooth transition, fade-in effect, or subtle parallax movement when the random photo/visual loads.
+
+### 3. Admin Dashboard UI/UX
+*   **Layout:** A modern, clean layout with a sidebar navigation, a top header displaying the active admin's email, and a main content area.
+*   **Secret Data Display:** Present the confidential data using sleek data tables, metric cards, and charts.
+*   **Logout:** A prominent "Sign Out" button that clears the session/token and redirects to the login screen.
+
+### 4. Tech Stack Preference
+[Insert your preferred tech stack here, e.g., Next.js + Tailwind CSS + Framer Motion, or React + Node.js, etc.]
+
+Please provide a step-by-step implementation guide, including the file structure, the logic for fetching the random photo prompt, the animation implementation, and backend authentication.
